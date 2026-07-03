@@ -1,0 +1,1 @@
+import type { Exercise } from "@/types/workout";export function calculateProgress(total:number,left:number){if(total<=0)return 0;return Math.max(0,Math.min(100,((total-left)/total)*100))}export function getCoachCue(ex:Exercise,left:number){if(left<=5)return"ใกล้จบเซ็ตแล้ว เร่งจังหวะ!";return ex.cue}
